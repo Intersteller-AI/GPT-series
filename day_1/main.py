@@ -1,5 +1,5 @@
 """
-🧩 Build Your Own LLM – Day 1: How ChatGPT Works (Interactive Demo)
+🧩 Build Your Own LLM – Day 1: How ChatGPT Works
 
 This mini demo walks you through the simplified steps of how ChatGPT
 processes text — from input to output — in a way that’s easy to follow.
@@ -80,4 +80,4 @@ print("4️⃣ Finally, a response was predicted step-by-step.\n")
 
 print("💡 Try different inputs (short vs long sentences) to see how token counts change!")
 print("----------------------------------------------------------")
-print("End of Day 1 Demo 🚀")
+print("👋 Goodbye! Have a great day!")
